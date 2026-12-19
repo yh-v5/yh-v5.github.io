@@ -24,69 +24,55 @@
 <text class="bp-t3" x="864" y="484">SCALE</text>
 <text class="bp-t" x="864" y="508">N.T.S.</text>
 <text class="bp-t" x="44" y="92">A / SEQUENTIAL (EITHER ORDER)</text>
-<rect class="bp-ln" x="72" y="108" width="100" height="32"/>
-<text class="bp-t" x="122" y="128" text-anchor="middle">PRUNE</text>
-<rect class="bp-ln" x="204" y="108" width="100" height="32"/>
-<text class="bp-t" x="254" y="128" text-anchor="middle">RECOVER</text>
-<line class="bp-ln" x1="176" y1="124" x2="200" y2="124" marker-end="url(#ah-03)"/>
-<rect class="bp-ln" x="336" y="108" width="100" height="32"/>
-<text class="bp-t" x="386" y="128" text-anchor="middle">ERASE</text>
-<line class="bp-ln" x1="308" y1="124" x2="332" y2="124" marker-end="url(#ah-03)"/>
-<text class="bp-t3" x="458" y="121">ERASURE RUNS ON A SPARSE</text>
-<text class="bp-t3" x="458" y="135">PATTERN CHOSEN WITHOUT IT</text>
-<rect class="bp-ln" x="72" y="168" width="100" height="32"/>
-<text class="bp-t" x="122" y="188" text-anchor="middle">ERASE</text>
-<rect class="bp-ln" x="204" y="168" width="100" height="32"/>
-<text class="bp-t" x="254" y="188" text-anchor="middle">PRUNE</text>
-<line class="bp-ln" x1="176" y1="184" x2="200" y2="184" marker-end="url(#ah-03)"/>
-<rect class="bp-ln" x="336" y="168" width="100" height="32"/>
-<text class="bp-t" x="386" y="188" text-anchor="middle">RECOVER</text>
-<line class="bp-ln" x1="308" y1="184" x2="332" y2="184" marker-end="url(#ah-03)"/>
-<text class="bp-t3" x="458" y="181">PRUNING WEAKENS THE ERASURE,</text>
-<text class="bp-t3" x="458" y="195">RECOVERY RESTORES THE TARGET</text>
-<line class="bp-hair" x1="44" y1="232" x2="652" y2="232"/>
+<rect class="bp-ln" x="72" y="108" width="180" height="34"/>
+<text class="bp-t" x="162" y="129" text-anchor="middle">PRUNE</text>
+<rect class="bp-ln" x="382" y="108" width="180" height="34"/>
+<text class="bp-t" x="472" y="129" text-anchor="middle">RECOVER</text>
+<line class="bp-ln" x1="256" y1="125" x2="378" y2="125" marker-end="url(#ah-03)"/>
+<rect class="bp-ln" x="692" y="108" width="180" height="34"/>
+<text class="bp-t" x="782" y="129" text-anchor="middle">ERASE</text>
+<line class="bp-ln" x1="566" y1="125" x2="688" y2="125" marker-end="url(#ah-03)"/>
+<rect class="bp-ln" x="72" y="168" width="180" height="34"/>
+<text class="bp-t" x="162" y="189" text-anchor="middle">ERASE</text>
+<rect class="bp-ln" x="382" y="168" width="180" height="34"/>
+<text class="bp-t" x="472" y="189" text-anchor="middle">PRUNE</text>
+<line class="bp-ln" x1="256" y1="185" x2="378" y2="185" marker-end="url(#ah-03)"/>
+<rect class="bp-ln" x="692" y="168" width="180" height="34"/>
+<text class="bp-t" x="782" y="189" text-anchor="middle">RECOVER</text>
+<line class="bp-ln" x1="566" y1="185" x2="688" y2="185" marker-end="url(#ah-03)"/>
+<line class="bp-hair" x1="44" y1="232" x2="916" y2="232"/>
 <text class="bp-t" x="44" y="258">B / ERASE-WHILE-SPARSIFY (EWS)</text>
-<line class="bp-dim" x1="120" y1="282" x2="590" y2="282"/>
+<line class="bp-dim" x1="120" y1="282" x2="870" y2="282"/>
 <line class="bp-dim" x1="120" y1="277" x2="120" y2="287"/>
-<line class="bp-dim" x1="590" y1="277" x2="590" y2="287"/>
-<rect class="bp-paper" x="211.1" y="274" width="287.8" height="16"/>
-<text class="bp-t2" x="355" y="286" text-anchor="middle">ERASE + PRESERVE LOSSES AT EVERY STEP</text>
+<line class="bp-dim" x1="870" y1="277" x2="870" y2="287"/>
+<rect class="bp-paper" x="351.1" y="274" width="287.8" height="16"/>
+<text class="bp-t2" x="495" y="286" text-anchor="middle">ERASE + PRESERVE LOSSES AT EVERY STEP</text>
 <line class="bp-ln" x1="120" y1="300" x2="120" y2="424"/>
-<line class="bp-ln" x1="120" y1="424" x2="590" y2="424"/>
+<line class="bp-ln" x1="120" y1="424" x2="870" y2="424"/>
 <line class="bp-ln" x1="114" y1="403.333" x2="120" y2="403.333"/>
 <text class="bp-t3" x="108" y="407.333" text-anchor="end">0.5</text>
-<line class="bp-hair" x1="120" y1="403.333" x2="590" y2="403.333"/>
+<line class="bp-hair" x1="120" y1="403.333" x2="870" y2="403.333"/>
 <line class="bp-ln" x1="114" y1="382.667" x2="120" y2="382.667"/>
 <text class="bp-t3" x="108" y="386.667" text-anchor="end">0.6</text>
-<line class="bp-hair" x1="120" y1="382.667" x2="590" y2="382.667"/>
+<line class="bp-hair" x1="120" y1="382.667" x2="870" y2="382.667"/>
 <line class="bp-ln" x1="114" y1="362" x2="120" y2="362"/>
 <text class="bp-t3" x="108" y="366" text-anchor="end">0.7</text>
-<line class="bp-hair" x1="120" y1="362" x2="590" y2="362"/>
+<line class="bp-hair" x1="120" y1="362" x2="870" y2="362"/>
 <line class="bp-ln" x1="114" y1="341.333" x2="120" y2="341.333"/>
 <text class="bp-t3" x="108" y="345.333" text-anchor="end">0.8</text>
-<line class="bp-hair" x1="120" y1="341.333" x2="590" y2="341.333"/>
+<line class="bp-hair" x1="120" y1="341.333" x2="870" y2="341.333"/>
 <line class="bp-ln" x1="114" y1="320.667" x2="120" y2="320.667"/>
 <text class="bp-t3" x="108" y="324.667" text-anchor="end">0.9</text>
-<line class="bp-hair" x1="120" y1="320.667" x2="590" y2="320.667"/>
+<line class="bp-hair" x1="120" y1="320.667" x2="870" y2="320.667"/>
 <line class="bp-ln" x1="114" y1="300" x2="120" y2="300"/>
 <text class="bp-t3" x="108" y="304" text-anchor="end">1.0</text>
-<line class="bp-hair" x1="120" y1="300" x2="590" y2="300"/>
-<text class="bp-t2" x="355" y="446" text-anchor="middle">TRAINING STEP</text>
+<line class="bp-hair" x1="120" y1="300" x2="870" y2="300"/>
+<text class="bp-t2" x="495" y="446" text-anchor="middle">TRAINING STEP</text>
 <text class="bp-t2" x="70" y="362" text-anchor="middle" transform="rotate(-90 70 362)">DENSITY</text>
-<path class="bp-curve2" d="M120.0 300.0 L167.0 300.0 L167.0 328.0 L214.0 328.0 L214.0 350.4 L261.0 350.4 L261.0 367.9 L308.0 367.9 L308.0 381.0 L355.0 381.0 L355.0 390.4 L402.0 390.4 L402.0 396.7 L449.0 396.7 L449.0 400.5 L496.0 400.5 L496.0 402.5 L543.0 402.5 L543.0 403.2 L590.0 403.2 L590.0 403.3"/>
-<line class="bp-ghost" x1="120" y1="403.333" x2="590" y2="403.333"/>
+<path class="bp-curve2" d="M120.0 300.0 L195.0 300.0 L195.0 328.0 L270.0 328.0 L270.0 350.4 L345.0 350.4 L345.0 367.9 L420.0 367.9 L420.0 381.0 L495.0 381.0 L495.0 390.4 L570.0 390.4 L570.0 396.7 L645.0 396.7 L645.0 400.5 L720.0 400.5 L720.0 402.5 L795.0 402.5 L795.0 403.2 L870.0 403.2 L870.0 403.3"/>
+<line class="bp-ghost" x1="120" y1="403.333" x2="870" y2="403.333"/>
 <text class="bp-t3" x="128" y="395.333">TARGET DENSITY</text>
-<text class="bp-t3" x="345.6" y="316.533">EACH STEP: PRUNE BY MAGNITUDE,</text>
-<text class="bp-t3" x="345.6" y="330.533">REGROW BY GRADIENT</text>
-<text class="bp-t" x="700" y="118">DENSITY 0.9 TO 0.5</text>
-<text class="bp-t2" x="700" y="136">MATCHED SPARSE BUDGETS</text>
-<text class="bp-t" x="700" y="184">3 ERASURE TASKS</text>
-<text class="bp-t2" x="700" y="202">STYLE, OBJECT, EXPLICIT</text>
-<text class="bp-t" x="700" y="250">SD 1.4, SD3-MEDIUM</text>
-<text class="bp-t2" x="700" y="268">U-NET AND MMDIT</text>
-<text class="bp-t3" x="700" y="316">CROSS-ATTN K, V:</text>
-<text class="bp-t3" x="700" y="332">PRUNED BY CONCEPT RATIO</text>
-<text class="bp-t3" x="700" y="356">CONV LAYERS:</text>
-<text class="bp-t3" x="700" y="372">MAGNITUDE PRUNE, GRADIENT REGROW</text>
+<text class="bp-t3" x="480" y="316.533">EACH STEP: PRUNE BY MAGNITUDE,</text>
+<text class="bp-t3" x="480" y="330.533">REGROW BY GRADIENT</text>
 <text class="bp-tb" x="44" y="500">ONE RUN, NO SEPARATE PRE-PRUNING OR RECOVERY STAGE</text>
 </svg>

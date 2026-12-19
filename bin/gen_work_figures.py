@@ -237,24 +237,22 @@ def fig_ews():
     s.frame("03", "JOINT SPARSIFY + ERASE", "EWS")
     # A / the two sequential orders, each stage trained on its own
     s.text(44, 92, "A / SEQUENTIAL (EITHER ORDER)", "bp-t")
-    bw, bh, bx0, step = 100, 32, 72, 132
+    bw, bh, bx0, step = 180, 34, 72, 310
     rows = [
-        (108, ("PRUNE", "RECOVER", "ERASE"), ("ERASURE RUNS ON A SPARSE", "PATTERN CHOSEN WITHOUT IT")),
-        (168, ("ERASE", "PRUNE", "RECOVER"), ("PRUNING WEAKENS THE ERASURE,", "RECOVERY RESTORES THE TARGET")),
+        (108, ("PRUNE", "RECOVER", "ERASE")),
+        (168, ("ERASE", "PRUNE", "RECOVER")),
     ]
-    for y, stages, (n1, n2) in rows:
+    for y, stages in rows:
         for i, lab in enumerate(stages):
             x = bx0 + i * step
             s.rect(x, y, bw, bh, "bp-ln")
             s.text(x + bw / 2, y + bh / 2 + 4, lab, "bp-t", "middle")
             if i:
                 s.arrow(x - step + bw + 4, y + bh / 2, x - 4, y + bh / 2)
-        s.text(bx0 + 2 * step + bw + 22, y + 13, n1, "bp-t3")
-        s.text(bx0 + 2 * step + bw + 22, y + 27, n2, "bp-t3")
-    s.line(44, 232, 652, 232, "bp-hair")
+    s.line(44, 232, 916, 232, "bp-hair")
     # B / EwS: one run, density lowered gradually under the joint objective
     s.text(44, 258, "B / ERASE-WHILE-SPARSIFY (EWS)", "bp-t")
-    px, py, pw, ph = 120, 300, 470, 124  # plot box
+    px, py, pw, ph = 120, 300, 750, 124  # plot box
     lo, hi = 0.4, 1.0
 
     def X(t):
@@ -286,17 +284,6 @@ def fig_ews():
     s.text(px + 8, Y(target) - 8, "TARGET DENSITY", "bp-t3")
     s.text(X(0.48), Y(0.92), "EACH STEP: PRUNE BY MAGNITUDE,", "bp-t3")
     s.text(X(0.48), Y(0.92) + 14, "REGROW BY GRADIENT", "bp-t3")
-    # side notes
-    s.text(700, 118, "DENSITY 0.9 TO 0.5", "bp-t")
-    s.text(700, 136, "MATCHED SPARSE BUDGETS", "bp-t2")
-    s.text(700, 184, "3 ERASURE TASKS", "bp-t")
-    s.text(700, 202, "STYLE, OBJECT, EXPLICIT", "bp-t2")
-    s.text(700, 250, "SD 1.4, SD3-MEDIUM", "bp-t")
-    s.text(700, 268, "U-NET AND MMDIT", "bp-t2")
-    s.text(700, 316, "CROSS-ATTN K, V:", "bp-t3")
-    s.text(700, 332, "PRUNED BY CONCEPT RATIO", "bp-t3")
-    s.text(700, 356, "CONV LAYERS:", "bp-t3")
-    s.text(700, 372, "MAGNITUDE PRUNE, GRADIENT REGROW", "bp-t3")
     s.text(44, 500, "ONE RUN, NO SEPARATE PRE-PRUNING OR RECOVERY STAGE", "bp-tb")
     return s
 
