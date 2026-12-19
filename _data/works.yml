@@ -30,7 +30,7 @@
   num: "02"
   short: DiP-MEMHD
   venue_short: IEEE IoT-J
-  status: Early Access
+  status: Published
   statement: Fitting multi-centroid hyperdimensional classifiers onto compact in-memory computing arrays by pruning dimensions without losing what matters.
   medium: Multi-centroid associative memory, dimension pruning with calibration and variance-based weighting
   substrate: Compact IMC arrays, 64 × 64 and 128 × 128

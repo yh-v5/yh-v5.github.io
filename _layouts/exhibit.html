@@ -72,7 +72,15 @@ layout: swiss
       </div>
       <div class="cap-row">
         <dt>Venue</dt>
-        <dd>{{ venue }}{% if e.location %}, {{ e.location }}{% endif %}</dd>
+        <dd>
+          {{- venue -}}
+          {%- if e.type == 'article' -%}
+            {%- if e.volume %}, vol. {{ e.volume }}{% endif -%}
+            {%- if e.number %}, no. {{ e.number }}{% endif -%}
+            {%- if e.pages %}, pp. {{ e.pages }}{% endif -%}
+          {%- endif -%}
+          {%- if e.location %}, {{ e.location }}{% endif -%}
+        </dd>
       </div>
       <div class="cap-row">
         <dt>Year</dt>
