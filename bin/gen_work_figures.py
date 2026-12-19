@@ -237,22 +237,25 @@ def fig_ews():
     s.frame("03", "JOINT SPARSIFY + ERASE", "EWS")
     # A / the two sequential orders, each stage trained on its own
     s.text(44, 92, "A / SEQUENTIAL (EITHER ORDER)", "bp-t")
-    bw, bh, bx0, step = 180, 34, 72, 310
+    bw, bh, bx0, step = 140, 34, 72, 200
+    nx = 680  # right-hand notes, one short line per row
     rows = [
-        (108, ("PRUNE", "RECOVER", "ERASE")),
-        (168, ("ERASE", "PRUNE", "RECOVER")),
+        (108, ("PRUNE", "RECOVER", "ERASE"), "MASK CHOSEN WITHOUT ERASURE"),
+        (168, ("ERASE", "PRUNE", "RECOVER"), "TARGET PARTLY COMES BACK"),
     ]
-    for y, stages in rows:
+    for y, stages, note in rows:
         for i, lab in enumerate(stages):
             x = bx0 + i * step
             s.rect(x, y, bw, bh, "bp-ln")
             s.text(x + bw / 2, y + bh / 2 + 4, lab, "bp-t", "middle")
             if i:
                 s.arrow(x - step + bw + 4, y + bh / 2, x - 4, y + bh / 2)
+        s.line(bx0 + 2 * step + bw + 8, y + bh / 2, nx - 10, y + bh / 2, "bp-dim")
+        s.text(nx, y + bh / 2 + 4, note, "bp-t2")
     s.line(44, 232, 916, 232, "bp-hair")
     # B / EwS: one run, density lowered gradually under the joint objective
     s.text(44, 258, "B / ERASE-WHILE-SPARSIFY (EWS)", "bp-t")
-    px, py, pw, ph = 120, 300, 750, 124  # plot box
+    px, py, pw, ph = 120, 300, 520, 124  # plot box
     lo, hi = 0.4, 1.0
 
     def X(t):
@@ -281,9 +284,12 @@ def fig_ews():
         d += f" L{X(k / n):.1f} {Y(target + (1 - target) * (1 - (k - 1) / n) ** 3):.1f} L{X(k / n):.1f} {Y(v):.1f}"
     s.path(d, "bp-curve2")
     s.line(px, Y(target), px + pw, Y(target), "bp-ghost")
-    s.text(px + 8, Y(target) - 8, "TARGET DENSITY", "bp-t3")
-    s.text(X(0.48), Y(0.92), "EACH STEP: PRUNE BY MAGNITUDE,", "bp-t3")
-    s.text(X(0.48), Y(0.92) + 14, "REGROW BY GRADIENT", "bp-t3")
+    s.text(px + 8, Y(target) - 8, "TARGET DENSITY (0.9 TO 0.5)", "bp-t3")
+    # which weights go, per layer type
+    s.text(nx, py + 4, "PRUNING RULE", "bp-t3")
+    for y, key, val in [(py + 30, "CONV", "MAGNITUDE, THEN REGROW"), (py + 54, "ATTN K, V", "CONCEPT RATIO")]:
+        s.text(nx, y, key, "bp-t3")
+        s.text(nx + 76, y, val, "bp-t2")
     s.text(44, 500, "ONE RUN, NO SEPARATE PRE-PRUNING OR RECOVERY STAGE", "bp-tb")
     return s
 
