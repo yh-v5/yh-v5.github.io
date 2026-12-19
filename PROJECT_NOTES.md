@@ -1,6 +1,6 @@
 # Project Notes — yh-v5.github.io
 
-> **Status (2026-09-28):** Site is live with a custom neo-Swiss / blueprint theme (see "Design" below) layered on al-folio. Four works, each with its own exhibit page: HyperSPACE (ISLPED '26), DiP-MEMHD (IEEE IoT-J, Early Access), MEMHD (DATE '25), and HDC normalization (AISP 2024). Navigation is Index / Works / News / Contact. CV, projects and blog are still hidden behind `nav: false` and still use the stock al-folio layout.
+> **Status (2026-09-28):** Site is live with a custom neo-Swiss / blueprint theme (see "Design" below) layered on al-folio. Five works, each with its own exhibit page: HyperSPACE (ISLPED '26), DiP-MEMHD (IEEE IoT-J, Early Access), EwS (ICLR '27, added 2026-12-19), MEMHD (DATE '25), and HDC normalization (AISP 2024). Navigation is Index / Works / News / Contact. CV, projects and blog are still hidden behind `nav: false` and still use the stock al-folio layout.
 
 > **For the next agent:** This file is excluded from the published site (see `_config.yml` exclude list). Skim this end-to-end before touching anything. Then re-read [`AGENTS.md`](AGENTS.md) for al-folio-specific build conventions.
 
@@ -177,12 +177,13 @@ Watch the **Deploy site** workflow at https://github.com/yh-v5/yh-v5.github.io/a
 
 ## Publications
 
-The bib file lives at `_bibliography/papers.bib`. **Four entries**, each marked `selected: true`. Status as of 2026-09-28:
+The bib file lives at `_bibliography/papers.bib`. **Five entries**, each marked `selected: true`. Entry order in the file is the catalogue order (jekyll-scholar keeps file order), so it must match the list order in `_data/works.yml`. Status as of 2026-12-19:
 
 1. **HyperSPACE (ISLPED '26) — published.** Accepted as a poster on 2026-05-19, presented in Evanston, IL (Aug 5–7, 2026). ACM DOI `10.1145/3816440.3818512`. Authors confirmed from the ACM DL notice: _Yeong Hwan Oh, Do Yeong Kang, Juhong Park, Chanwook Hwang, Kang Eun Jeon, Jong Hwan Ko_.
 2. **DiP-MEMHD / Multi-Centroid HDC for Compact IMC (IEEE IoT-J) — Early Access since 2026-09-02.** Key `kang2026dipmemhd`. DOI `10.1109/JIOT.2026.3730047`. Volume/issue/pages not assigned yet — add them and drop `note = {Early Access}` once the final issue is out (also update `status` in `_data/works.yml`). **Co-first authorship** (D. Y. Kang and Y. H. Oh) noted via `annotation`.
-3. **MEMHD (DATE 2025) — published.** DOI `10.23919/DATE64628.2025.10993253`, pp. 1–7, arXiv `2502.07834`, Lyon, France.
-4. **HDC normalization (AISP 2024) — published.** 「효율적 이미지 분류 작업을 위한 Hyperdimensional Computing 정규화 기법」, 인공지능신호처리학술대회 (AISP), October 2024. Authors Yeong Hwan Oh, Jong Hwan Ko. The Korean title is kept as the main title on purpose; the English title is in the custom `title_en` field. No DOI; the PDF is not posted (check the proceedings' author-posting policy before adding `pdf:`).
+3. **EwS / Erase-while-Sparsify (ICLR 2027) — added 2026-12-19 from the IRIS Lab page (C122, https://iris.skku.edu/publication/c122_iclr_2026/).** Key `kang2027ews`. Authors _Yunsung Kang, Yeong Hwan Oh, Tae-Young Lee, Gyeong-Moon Park, Kang Eun Jeon, Yani Ioannou, Jong Hwan Ko_ (no equal-contribution or corresponding marks given on the IRIS page). Abstract copied from the IRIS page. Placed third by request although its year (2027) is the newest. No DOI, arXiv, OpenReview or PDF link yet; `status: Accepted` in `_data/works.yml`. Add the links and confirm the status once the proceedings are out.
+4. **MEMHD (DATE 2025) — published.** DOI `10.23919/DATE64628.2025.10993253`, pp. 1–7, arXiv `2502.07834`, Lyon, France.
+5. **HDC normalization (AISP 2024) — published.** 「효율적 이미지 분류 작업을 위한 Hyperdimensional Computing 정규화 기법」, 인공지능신호처리학술대회 (AISP), October 2024. Authors Yeong Hwan Oh, Jong Hwan Ko. The Korean title is kept as the main title on purpose; the English title is in the custom `title_en` field. No DOI; the PDF is not posted (check the proceedings' author-posting policy before adding `pdf:`).
 
 Still open: attach `pdf:` (file under `assets/pdf/`) and `code:` URLs if desired, and replace the schematic exhibit figures with the papers' real overview figures.
 

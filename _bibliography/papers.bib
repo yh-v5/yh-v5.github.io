@@ -6,6 +6,9 @@
 #   †  corresponding author
 # These are added directly into BibTeX `last name` fields and rendered as
 # superscripts by _layouts/bib.liquid (see its regex_replace).
+#
+# Entry order = catalogue order on /publications/ (No. 01 first). Keep it in
+# step with the list order in _data/works.yml.
 
 # ── 2026 ────────────────────────────────────────────────────────────────────────
 
@@ -36,6 +39,20 @@
   note        = {Early Access},
   annotation  = {* D. Y. Kang and Y. H. Oh contributed equally as co-first authors. † Co-corresponding authors: K. E. Jeon and J. H. Ko.},
   abstract    = {This work presents MEMHD, a memory-efficient multi-centroid HDC framework, together with DiP-MEMHD that prunes dimensions while preserving critical information through calibration and variance-based weighting. MEMHD achieves 10.60x better memory efficiency at comparable accuracy and 14.61\% higher accuracy with the same memory usage compared to existing binary HDC baselines. DiP-MEMHD shows 2.47\% higher accuracy than existing pruning metrics and 22.4\% higher accuracy than state-of-the-art binary HDC models on compact IMC arrays (64x64, 128x128) with 6--8x better energy efficiency, enabling always-on IoT classification on compact edge devices.}
+}
+
+# ── 2027 (listed third on purpose: entry order here is the catalogue order) ──────
+
+@inproceedings{kang2027ews,
+  abbr        = {ICLR},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {{Erase-while-Sparsify}: Joint Sparse Training and Concept Erasure for Diffusion Models},
+  author      = {Kang, Yunsung and Oh, Yeong Hwan and Lee, Tae-Young and Park, Gyeong-Moon and Jeon, Kang Eun and Ioannou, Yani and Ko, Jong Hwan},
+  booktitle   = {International Conference on Learning Representations (ICLR)},
+  year        = {2027},
+  abstract    = {Text-to-image diffusion models are often deployed under both prescribed parameter budgets and content-policy constraints requiring the suppression of undesirable or restricted concepts. A common approach is sequential: prune and recover the model before erasure, or erase the target concept before sparsification and recovery. Both orders optimize the stages separately. In the former, erasure is performed on a sparse connectivity pattern selected without its objective; in the latter, subsequent pruning weakens the target--retained separation established by erasure, and recovery without the erasure objective partially restores the target concept. We propose Erase-while-Sparsify (EwS), a unified framework that jointly optimizes sparsification and concept erasure. Rather than fixing the sparse topology or imposing the target sparsity at the outset, EwS progressively reduces model density under joint erasure and preservation objectives, so that the weights adapt to both objectives as the sparse budget is imposed. It applies gradual magnitude pruning and gradient-based regrowth to convolutional layers, while using a concept-ratio criterion to prioritize cross-attention key and value connections with high target-relative weight scores for removal. We evaluate EwS on artistic-style, object-class, and explicit-content erasure under matched sparse budgets. On SD 1.4, it achieves a favorable erasure--preservation trade-off over sequential baselines across target densities from 0.9 to 0.5, without separate pre-pruning and recovery stages. We further show that EwS extends beyond U-Net architectures to the MMDiT-based SD3-medium.},
+  keywords    = {Diffusion Models, Concept Erasure, Sparse Training, Pruning}
 }
 
 # ── 2025 ────────────────────────────────────────────────────────────────────────

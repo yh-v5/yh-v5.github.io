@@ -17,8 +17,8 @@ nav_order: 2
   <div class="g">
     <h1 class="ph-title">Selected<br>works</h1>
     <p class="ph-lede">
-      Papers on sparse, hardware-aware hyperdimensional computing. Each title opens an exhibit page with a figure, spec sheet, abstract,
-      and BibTeX.
+      Papers on sparse, efficient AI, from hardware-aware hyperdimensional computing to sparse training for diffusion models. Each title
+      opens an exhibit page with a figure, spec sheet, abstract, and BibTeX.
     </p>
   </div>
 </section>

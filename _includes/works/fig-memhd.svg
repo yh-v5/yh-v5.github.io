@@ -1,7 +1,7 @@
-<svg class="bp" viewBox="0 0 960 540" role="img" aria-labelledby="t-03 d-03" xmlns="http://www.w3.org/2000/svg">
-<title id="t-03">MEMHD: array utilization with one versus many centroids per class</title>
-<desc id="d-03">Schematic. With one vector per class only a few columns of the IMC array are used, and vectors longer than the array need extra cycles. With multi-centroid class memories every column is used and inference takes one cycle.</desc>
-<defs><marker id="ah-03" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="bp-fill" d="M0 0 L10 5 L0 10 z"/></marker><pattern id="hatch-03" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="bp-hatchline" x1="0" y1="0" x2="0" y2="7"/></pattern></defs>
+<svg class="bp" viewBox="0 0 960 540" role="img" aria-labelledby="t-04 d-04" xmlns="http://www.w3.org/2000/svg">
+<title id="t-04">MEMHD: array utilization with one versus many centroids per class</title>
+<desc id="d-04">Schematic. With one vector per class only a few columns of the IMC array are used, and vectors longer than the array need extra cycles. With multi-centroid class memories every column is used and inference takes one cycle.</desc>
+<defs><marker id="ah-04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="bp-fill" d="M0 0 L10 5 L0 10 z"/></marker><pattern id="hatch-04" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="bp-hatchline" x1="0" y1="0" x2="0" y2="7"/></pattern></defs>
 <rect class="bp-hair" x="10" y="10" width="940" height="520"/>
 <rect class="bp-ln2" x="24" y="24" width="912" height="492"/>
 <line class="bp-ln" x1="15" y1="24" x2="33" y2="24"/>
@@ -12,13 +12,13 @@
 <line class="bp-ln" x1="24" y1="507" x2="24" y2="525"/>
 <line class="bp-ln" x1="927" y1="516" x2="945" y2="516"/>
 <line class="bp-ln" x1="936" y1="507" x2="936" y2="525"/>
-<text class="bp-tb" x="44" y="56">FIG. 03 / ARRAY UTILIZATION</text>
+<text class="bp-tb" x="44" y="56">FIG. 04 / ARRAY UTILIZATION</text>
 <rect class="bp-ln" x="636" y="468" width="300" height="48"/>
 <line class="bp-ln" x1="716" y1="468" x2="716" y2="516"/>
 <line class="bp-ln" x1="856" y1="468" x2="856" y2="516"/>
 <line class="bp-hair" x1="636" y1="492" x2="936" y2="492"/>
 <text class="bp-t3" x="644" y="484">FIG.</text>
-<text class="bp-t" x="644" y="508">03</text>
+<text class="bp-t" x="644" y="508">04</text>
 <text class="bp-t3" x="724" y="484">SUBJECT</text>
 <text class="bp-t" x="724" y="508">MEMHD</text>
 <text class="bp-t3" x="864" y="484">SCALE</text>
@@ -52,30 +52,30 @@
 <rect class="bp-t-d" x="177" y="264" width="30" height="30"/>
 <rect class="bp-t-d" x="177" y="299" width="30" height="30"/>
 <text class="bp-t2" x="192" y="114" text-anchor="middle">D</text>
-<rect class="bp-idle" x="212" y="124" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="212" y="159" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="212" y="194" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="212" y="229" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="212" y="264" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="212" y="299" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="247" y="124" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="247" y="159" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="247" y="194" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="247" y="229" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="247" y="264" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="247" y="299" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="282" y="124" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="282" y="159" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="282" y="194" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="282" y="229" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="282" y="264" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="282" y="299" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="317" y="124" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="317" y="159" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="317" y="194" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="317" y="229" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="317" y="264" width="30" height="30" fill="url(#hatch-03)"/>
-<rect class="bp-idle" x="317" y="299" width="30" height="30" fill="url(#hatch-03)"/>
+<rect class="bp-idle" x="212" y="124" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="212" y="159" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="212" y="194" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="212" y="229" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="212" y="264" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="212" y="299" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="247" y="124" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="247" y="159" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="247" y="194" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="247" y="229" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="247" y="264" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="247" y="299" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="282" y="124" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="282" y="159" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="282" y="194" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="282" y="229" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="282" y="264" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="282" y="299" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="317" y="124" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="317" y="159" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="317" y="194" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="317" y="229" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="317" y="264" width="30" height="30" fill="url(#hatch-04)"/>
+<rect class="bp-idle" x="317" y="299" width="30" height="30" fill="url(#hatch-04)"/>
 <rect class="bp-ln" x="66" y="118" width="287" height="217"/>
 <rect class="bp-overflow" x="72" y="341" width="30" height="30"/>
 <rect class="bp-overflow" x="72" y="376" width="30" height="30"/>

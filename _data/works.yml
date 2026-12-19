@@ -48,8 +48,30 @@
     - label: Energy efficiency on compact arrays
       value: 6–8× better
 
-- key: kang2025memhd
+- key: kang2027ews
   num: "03"
+  short: EwS
+  venue_short: ICLR ’27
+  status: Accepted
+  statement: Pruning a text-to-image diffusion model and erasing a concept from it in one run, so the sparse weights are shaped by both objectives at once.
+  medium: Joint sparse training and concept erasure, gradual magnitude pruning with gradient-based regrowth, concept-ratio pruning of cross-attention keys and values
+  substrate: Stable Diffusion 1.4 (U-Net), SD3-medium (MMDiT)
+  figure: works/fig-ews.svg
+  figure_caption: Sequential pipelines train pruning, recovery and erasure as separate stages. Erasing after pruning works on a sparse pattern chosen without the erasure objective; pruning after erasing weakens the separation erasure set up, and recovery brings the target back. EwS lowers density step by step under joint erasure and preservation losses, so the weights adapt to both as the sparse budget is imposed.
+  specs:
+    - label: Target densities
+      value: 0.9 to 0.5
+    - label: Erasure tasks
+      value: Artistic style, object class, explicit content
+    - label: Models
+      value: SD 1.4 (U-Net), SD3-medium (MMDiT)
+    - label: Pipeline
+      value: Single stage, no separate pre-pruning or recovery
+    - label: vs. sequential baselines
+      value: Favorable erasure–preservation trade-off at matched sparse budgets
+
+- key: kang2025memhd
+  num: "04"
   short: MEMHD
   venue_short: DATE ’25
   status: Published
@@ -67,7 +89,7 @@
       value: Single cycle, fully utilized array
 
 - key: oh2024hdcnorm
-  num: "04"
+  num: "05"
   short: HDC Normalization
   venue_short: AISP 2024
   status: Published

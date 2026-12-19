@@ -8,6 +8,7 @@
 
 "kang":
   - firstname: ["Do Yeong", "D. Y."]
+  - firstname: ["Yunsung", "Y."]
 
 "hwang":
   - firstname: ["Chanwook", "C."]
@@ -20,3 +21,10 @@
 
 "park":
   - firstname: ["Juhong", "J."]
+  - firstname: ["Gyeong-Moon", "G.-M."]
+
+"lee":
+  - firstname: ["Tae-Young", "T.-Y."]
+
+"ioannou":
+  - firstname: ["Yani", "Y."]

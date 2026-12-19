@@ -226,14 +226,89 @@ def fig_dipmemhd():
     return s
 
 
-def fig_memhd():
+def fig_ews():
     s = Svg(
         "03",
+        "EwS: sequential pruning and erasure versus Erase-while-Sparsify",
+        "Schematic. Sequential pipelines either prune and recover the model before erasing a concept, so erasure runs on a sparse pattern "
+        "chosen without it, or erase first, so later pruning weakens the erasure and recovery restores the target. "
+        "EwS lowers model density step by step toward the target while erasure and preservation losses are optimized together.",
+    )
+    s.frame("03", "JOINT SPARSIFY + ERASE", "EWS")
+    # A / the two sequential orders, each stage trained on its own
+    s.text(44, 92, "A / SEQUENTIAL (EITHER ORDER)", "bp-t")
+    bw, bh, bx0, step = 100, 32, 72, 132
+    rows = [
+        (108, ("PRUNE", "RECOVER", "ERASE"), ("ERASURE RUNS ON A SPARSE", "PATTERN CHOSEN WITHOUT IT")),
+        (168, ("ERASE", "PRUNE", "RECOVER"), ("PRUNING WEAKENS THE ERASURE,", "RECOVERY RESTORES THE TARGET")),
+    ]
+    for y, stages, (n1, n2) in rows:
+        for i, lab in enumerate(stages):
+            x = bx0 + i * step
+            s.rect(x, y, bw, bh, "bp-ln")
+            s.text(x + bw / 2, y + bh / 2 + 4, lab, "bp-t", "middle")
+            if i:
+                s.arrow(x - step + bw + 4, y + bh / 2, x - 4, y + bh / 2)
+        s.text(bx0 + 2 * step + bw + 22, y + 13, n1, "bp-t3")
+        s.text(bx0 + 2 * step + bw + 22, y + 27, n2, "bp-t3")
+    s.line(44, 232, 652, 232, "bp-hair")
+    # B / EwS: one run, density lowered gradually under the joint objective
+    s.text(44, 258, "B / ERASE-WHILE-SPARSIFY (EWS)", "bp-t")
+    px, py, pw, ph = 120, 300, 470, 124  # plot box
+    lo, hi = 0.4, 1.0
+
+    def X(t):
+        return px + t * pw
+
+    def Y(v):
+        return py + ph - (v - lo) / (hi - lo) * ph
+
+    s.dim_h(px, px + pw, 282, "ERASE + PRESERVE LOSSES AT EVERY STEP")
+    s.line(px, py, px, py + ph, "bp-ln")
+    s.line(px, py + ph, px + pw, py + ph, "bp-ln")
+    for v in (0.5, 0.6, 0.7, 0.8, 0.9, 1.0):
+        s.line(px - 6, Y(v), px, Y(v), "bp-ln")
+        s.text(px - 12, Y(v) + 4, f"{v:.1f}", "bp-t3", "end")
+        s.line(px, Y(v), px + pw, Y(v), "bp-hair")
+    s.text(px + pw / 2, py + ph + 22, "TRAINING STEP", "bp-t2", "middle")
+    s.add(
+        f'<text class="bp-t2" x="{px - 50:g}" y="{py + ph / 2:g}" text-anchor="middle" '
+        f'transform="rotate(-90 {px - 50:g} {py + ph / 2:g})">DENSITY</text>'
+    )
+    # gradual (cubic) density schedule, applied in steps
+    target, n = 0.5, 10
+    d = f"M{X(0):.1f} {Y(1.0):.1f}"
+    for k in range(1, n + 1):
+        v = target + (1 - target) * (1 - k / n) ** 3
+        d += f" L{X(k / n):.1f} {Y(target + (1 - target) * (1 - (k - 1) / n) ** 3):.1f} L{X(k / n):.1f} {Y(v):.1f}"
+    s.path(d, "bp-curve2")
+    s.line(px, Y(target), px + pw, Y(target), "bp-ghost")
+    s.text(px + 8, Y(target) - 8, "TARGET DENSITY", "bp-t3")
+    s.text(X(0.48), Y(0.92), "EACH STEP: PRUNE BY MAGNITUDE,", "bp-t3")
+    s.text(X(0.48), Y(0.92) + 14, "REGROW BY GRADIENT", "bp-t3")
+    # side notes
+    s.text(700, 118, "DENSITY 0.9 TO 0.5", "bp-t")
+    s.text(700, 136, "MATCHED SPARSE BUDGETS", "bp-t2")
+    s.text(700, 184, "3 ERASURE TASKS", "bp-t")
+    s.text(700, 202, "STYLE, OBJECT, EXPLICIT", "bp-t2")
+    s.text(700, 250, "SD 1.4, SD3-MEDIUM", "bp-t")
+    s.text(700, 268, "U-NET AND MMDIT", "bp-t2")
+    s.text(700, 316, "CROSS-ATTN K, V:", "bp-t3")
+    s.text(700, 332, "PRUNED BY CONCEPT RATIO", "bp-t3")
+    s.text(700, 356, "CONV LAYERS:", "bp-t3")
+    s.text(700, 372, "MAGNITUDE PRUNE, GRADIENT REGROW", "bp-t3")
+    s.text(44, 500, "ONE RUN, NO SEPARATE PRE-PRUNING OR RECOVERY STAGE", "bp-tb")
+    return s
+
+
+def fig_memhd():
+    s = Svg(
+        "04",
         "MEMHD: array utilization with one versus many centroids per class",
         "Schematic. With one vector per class only a few columns of the IMC array are used, and vectors longer than the array need extra cycles. "
         "With multi-centroid class memories every column is used and inference takes one cycle.",
     )
-    s.frame("03", "ARRAY UTILIZATION", "MEMHD")
+    s.frame("04", "ARRAY UTILIZATION", "MEMHD")
     c, g, cols, rows = 30, 5, 8, 6
     aw = cols * (c + g) - g
     ah = rows * (c + g) - g
@@ -279,12 +354,12 @@ def fig_memhd():
 
 def fig_hdcnorm():
     s = Svg(
-        "04",
+        "05",
         "HDC normalization: class hypervector norm during online retraining",
         "Schematic after Figure 2 of the paper. Without normalization the L2 norm of class hypervectors grows steadily with epochs, "
         "so later updates move the model less. With per-epoch normalization the norm is reset to one after every epoch.",
     )
-    s.frame("04", "CLASS-HV NORM", "HDC-NORM")
+    s.frame("05", "CLASS-HV NORM", "HDC-NORM")
     px, py, pw, ph = 120, 96, 560, 312  # plot box
     ymax = 10.0
 
@@ -340,6 +415,7 @@ if __name__ == "__main__":
     for name, fn in [
         ("fig-hyperspace.svg", fig_hyperspace),
         ("fig-dipmemhd.svg", fig_dipmemhd),
+        ("fig-ews.svg", fig_ews),
         ("fig-memhd.svg", fig_memhd),
         ("fig-hdcnorm.svg", fig_hdcnorm),
     ]:
